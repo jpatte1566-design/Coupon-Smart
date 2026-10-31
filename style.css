@@ -1,0 +1,136 @@
+/* Coupon Smart: Learn to Save */
+/* ITEC 2380 Final Project */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #FFFFFF;
+    color: #333333;
+}
+
+/* Website Header */
+
+header {
+    background-color: #FFFFFF;
+    text-align: center;
+    padding: 25px;
+}
+
+.logo h1 {
+    color: #228B45;
+    font-size: 40px;
+    margin-bottom: 5px;
+}
+
+.logo p {
+    color: #FF69B4;
+    font-size: 20px;
+    margin-top: 0;
+}
+
+/* Navigation Menu */
+
+nav {
+    background-color: #228B45;
+    padding: 15px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a:focus {
+    color: #FFD54F;
+    text-decoration: underline;
+}
+
+/* Welcome Section */
+
+.welcome {
+    background-color: #FFF0F5;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.welcome h2 {
+    font-size: 36px;
+    margin: 10px;
+}
+
+.welcome h2:nth-of-type(2) {
+    color: #FF69B4;
+}
+
+.welcome p {
+    font-size: 18px;
+    max-width: 650px;
+    margin: 25px auto;
+    line-height: 1.6;
+}
+
+/* Get Started Button */
+
+.button {
+    display: inline-block;
+    background-color: #FF69B4;
+    color: #FFFFFF;
+    padding: 15px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover,
+.button:focus {
+    background-color: #228B45;
+}
+
+/* Footer */
+
+footer {
+    background-color: #228B45;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Devices */
+
+@media screen and (max-width: 600px) {
+
+    .logo h1 {
+        font-size: 30px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .welcome {
+        padding: 50px 15px;
+    }
+
+    .welcome h2 {
+        font-size: 28px;
+    }
+
+}

@@ -1,9 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn how to coupon, find shopping deals, and save money at your favorite stores.">
 
     <title>Coupon Smart | Learn to Save</title>
 
@@ -14,16 +16,17 @@
 
     <!-- Website Header -->
     <header>
-        <div class="logo">
-            <h1>Coupon Smart</h1>
-            <p>Learn to Save!</p>
-        </div>
+        <a href="index.html">
+            <img class="logo" src="image/logo.png"
+                 alt="Coupon Smart - Learn to Save">
+        </a>
+        <p class="tagline">Smart Shoppers Save More!</p>
     </header>
 
     <!-- Navigation Menu -->
     <nav aria-label="Main navigation">
         <ul>
-            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html" aria-current="page">Home</a></li>
             <li><a href="couponing101.html">Couponing 101</a></li>
             <li><a href="publix.html">Publix</a></li>
             <li><a href="dollargeneral.html">Dollar General</a></li>
@@ -32,22 +35,124 @@
         </ul>
     </nav>
 
-    <!-- Main Website Content -->
     <main>
 
-        <!-- Welcome Section -->
+        <!-- Welcome Banner -->
         <section class="welcome">
-            <h2>Stop Paying Full Price.</h2>
-            <h2>Start Saving Smart!</h2>
+            <img class="banner-image"
+                 src="image/shopping-banner.png"
+                 alt="Shopping cart filled with groceries and savings coupons">
 
-            <p>
-                Learn how to coupon with easy-to-follow tutorials,
-                real shopping deals, and tips from experienced shoppers.
-            </p>
+            <div class="welcome-text">
+                <h1>Stop Paying Full Price.
+                    <span>Start Saving Smart!</span>
+                </h1>
 
-            <a href="couponing101.html" class="button">
-                Get Started
-            </a>
+                <p>Learn how to coupon with easy-to-follow tutorials,
+                   shopping deals, and tips from experienced shoppers.</p>
+
+                <a href="couponing101.html" class="button">
+                    Get Started
+                </a>
+            </div>
+        </section>
+
+        <!-- Beginner Couponing Steps -->
+        <section class="getting-started">
+            <h2>How to Get Started</h2>
+            <p>Saving money is easier than you think!</p>
+
+            <div class="card-container">
+
+                <article class="step-card">
+                    <span class="step-number">1</span>
+                    <h3>Learn the Basics</h3>
+                    <p>Discover how coupons work, where to find them,
+                       and how to use them correctly.</p>
+                    <a href="couponing101.html">Learn More</a>
+                </article>
+
+                <article class="step-card">
+                    <span class="step-number">2</span>
+                    <h3>Watch Tutorials</h3>
+                    <p>Follow experienced couponers as they demonstrate
+                       shopping trips and savings strategies.</p>
+                    <a href="videos.html">Watch Tutorials</a>
+                </article>
+
+                <article class="step-card">
+                    <span class="step-number">3</span>
+                    <h3>Start Saving</h3>
+                    <p>Choose your favorite store, plan your shopping
+                       trip, and put your new skills to work.</p>
+                    <a href="#stores">Explore Stores</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Shop by Store -->
+        <section class="stores" id="stores">
+            <h2>Shop by Store</h2>
+            <p>Explore couponing strategies at your favorite retailers.</p>
+
+            <div class="store-container">
+
+                <article class="store-card publix">
+                    <h3>Publix</h3>
+                    <p>BOGO deals and digital coupons.</p>
+                    <a href="publix.html" class="button">Explore Deals</a>
+                </article>
+
+                <article class="store-card dollar-general">
+                    <h3>Dollar General</h3>
+                    <p>Digital coupons and everyday savings.</p>
+                    <a href="dollargeneral.html" class="button">Explore Deals</a>
+                </article>
+
+                <article class="store-card cvs">
+                    <h3>CVS</h3>
+                    <p>ExtraBucks rewards and weekly offers.</p>
+                    <a href="morestores.html#cvs" class="button">Explore Deals</a>
+                </article>
+
+                <article class="store-card walgreens">
+                    <h3>Walgreens</h3>
+                    <p>Digital coupons and rewards.</p>
+                    <a href="morestores.html#walgreens" class="button">Explore Deals</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Video Tutorials -->
+        <section class="tutorials">
+            <h2>Featured Video Tutorials</h2>
+
+            <p>Learn from real shoppers sharing their couponing
+               experiences on social media.</p>
+
+            <div class="card-container">
+
+                <article class="video-card">
+                    <h3>YouTube</h3>
+                    <p>Detailed couponing tutorials and shopping trips.</p>
+                    <a href="videos.html#youtube" class="button">Watch Videos</a>
+                </article>
+
+                <article class="video-card">
+                    <h3>TikTok</h3>
+                    <p>Quick couponing tips and shopping strategies.</p>
+                    <a href="videos.html#tiktok" class="button">Watch Videos</a>
+                </article>
+
+                <article class="video-card">
+                    <h3>Instagram</h3>
+                    <p>Couponing reels, savings tips, and inspiration.</p>
+                    <a href="videos.html#instagram" class="button">Watch Videos</a>
+                </article>
+
+            </div>
         </section>
 
     </main>
@@ -56,6 +161,7 @@
     <footer>
         <p>&copy; 2026 Coupon Smart: Learn to Save</p>
         <p>Helping shoppers save money, one coupon at a time!</p>
+        <p>Educational website. Offers and coupon policies may change.</p>
     </footer>
 
 </body>

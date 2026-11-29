@@ -1,8 +1,15 @@
+
 /* Coupon Smart: Learn to Save */
 /* ITEC 2380 Final Project */
 
+/* General Website Styling */
+
 * {
     box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
@@ -10,26 +17,45 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     background-color: #FFFFFF;
     color: #333333;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+h2 {
+    color: #228B45;
+    font-size: 30px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+a:focus-visible {
+    outline: 3px solid #333333;
+    outline-offset: 4px;
 }
 
 /* Website Header */
 
 header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 6%;
     background-color: #FFFFFF;
-    text-align: center;
-    padding: 25px;
 }
 
-.logo h1 {
+.logo {
+    width: 320px;
+    display: block;
+}
+
+.tagline {
     color: #228B45;
-    font-size: 40px;
-    margin-bottom: 5px;
-}
-
-.logo p {
-    color: #FF69B4;
     font-size: 20px;
-    margin-top: 0;
+    font-weight: bold;
 }
 
 /* Navigation Menu */
@@ -53,45 +79,65 @@ nav a {
     color: #FFFFFF;
     text-decoration: none;
     font-weight: bold;
+    padding: 8px;
 }
 
 nav a:hover,
-nav a:focus {
+nav a:focus,
+nav a[aria-current="page"] {
     color: #FFD54F;
     text-decoration: underline;
 }
 
-/* Welcome Section */
+/* Welcome Banner */
 
 .welcome {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 420px;
     background-color: #FFF0F5;
-    text-align: center;
-    padding: 80px 20px;
+    overflow: hidden;
 }
 
-.welcome h2 {
-    font-size: 36px;
-    margin: 10px;
+.banner-image {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
 }
 
-.welcome h2:nth-of-type(2) {
-    color: #FF69B4;
+.welcome-text {
+    position: relative;
+    width: 52%;
+    padding: 50px 5%;
+}
+
+.welcome h1 {
+    font-size: 38px;
+    line-height: 1.3;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.welcome h1 span {
+    display: block;
+    color: #B51660;
 }
 
 .welcome p {
     font-size: 18px;
-    max-width: 650px;
-    margin: 25px auto;
-    line-height: 1.6;
+    margin-bottom: 25px;
 }
 
-/* Get Started Button */
+/* Website Buttons */
 
 .button {
     display: inline-block;
     background-color: #FF69B4;
-    color: #FFFFFF;
-    padding: 15px 30px;
+    color: #333333;
+    padding: 12px 24px;
     border-radius: 8px;
     text-decoration: none;
     font-weight: bold;
@@ -99,38 +145,522 @@ nav a:focus {
 
 .button:hover,
 .button:focus {
-    background-color: #228B45;
+    background-color: #FFD54F;
+    color: #333333;
 }
 
-/* Footer */
+/* Homepage Sections */
+
+.getting-started,
+.stores,
+.tutorials {
+    padding: 45px 6%;
+    text-align: center;
+}
+
+.getting-started {
+    background-color: #FFFFFF;
+}
+
+.stores {
+    background-color: #EAF6EC;
+}
+
+.tutorials {
+    background-color: #FFF0F5;
+}
+
+/* Beginner and Video Cards */
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 30px auto 0;
+}
+
+.step-card,
+.video-card {
+    background-color: #FFFFFF;
+    border: 1px solid #DDDDDD;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.step-card h3,
+.video-card h3 {
+    color: #228B45;
+    font-size: 22px;
+}
+
+.step-card a {
+    color: #176B35;
+    font-weight: bold;
+}
+
+.step-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: #FFD54F;
+    color: #333333;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Store Cards */
+
+.store-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+    margin: 30px auto 0;
+}
+
+.store-card {
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    padding: 25px 15px;
+    border-top: 6px solid #228B45;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.store-card h3 {
+    font-size: 24px;
+    margin-top: 0;
+}
+
+.publix h3 {
+    color: #228B45;
+}
+
+.dollar-general {
+    border-top-color: #FFD54F;
+}
+
+.dollar-general h3 {
+    color: #333333;
+}
+
+.cvs,
+.walgreens {
+    border-top-color: #CC0000;
+}
+
+.cvs h3,
+.walgreens h3 {
+    color: #CC0000;
+}
+
+/* Video Tutorial Cards */
+
+.video-card:nth-child(1) {
+    border-top: 6px solid #CC0000;
+}
+
+.video-card:nth-child(2) {
+    border-top: 6px solid #333333;
+}
+
+.video-card:nth-child(3) {
+    border-top: 6px solid #FF69B4;
+}
+
+/* Website Footer */
 
 footer {
     background-color: #228B45;
     color: #FFFFFF;
     text-align: center;
-    padding: 20px;
+    padding: 25px 15px;
+}
+
+footer p {
+    margin: 8px 0;
+}
+
+/* Tablet Devices */
+
+@media screen and (max-width: 900px) {
+
+    .store-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .welcome h1 {
+        font-size: 30px;
+    }
+
+    .welcome-text {
+        width: 55%;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
 }
 
 /* Mobile Devices */
 
 @media screen and (max-width: 600px) {
 
-    .logo h1 {
-        font-size: 30px;
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .logo {
+        width: 250px;
+    }
+
+    .tagline {
+        font-size: 16px;
     }
 
     nav ul {
         flex-direction: column;
         align-items: center;
-        gap: 15px;
+        gap: 10px;
     }
 
     .welcome {
-        padding: 50px 15px;
+        flex-direction: column;
+        min-height: auto;
     }
 
-    .welcome h2 {
+    .banner-image {
+        position: static;
+        width: 100%;
+        height: auto;
+    }
+
+    .welcome-text {
+        width: 100%;
+        padding: 25px 20px 35px;
+        text-align: center;
+    }
+
+    .welcome h1 {
         font-size: 28px;
+    }
+
+    .card-container,
+    .store-container {
+        grid-template-columns: 1fr;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+}
+
+/* Interior Content Pages */
+
+.page-banner {
+    background-color: #FFF0F5;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.page-banner h1 {
+    color: #176B35;
+    font-size: 42px;
+    margin: 0 0 10px;
+}
+
+.page-banner p {
+    font-size: 20px;
+    margin: 0;
+}
+
+.content-section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 35px 25px;
+}
+
+.content-section p,
+.content-section li {
+    font-size: 17px;
+}
+
+.content-section li {
+    margin-bottom: 10px;
+}
+
+.content-section ul li::marker,
+.content-section ol li::marker {
+    color: #176B35;
+    font-weight: bold;
+}
+
+/* Couponing Terminology */
+
+.coupon-terms {
+    background-color: #EAF6EC;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.coupon-terms dt {
+    color: #176B35;
+    font-size: 19px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.coupon-terms dd {
+    margin: 5px 0 15px;
+}
+
+/* Savings Comparison Table */
+
+.table-container {
+    overflow-x: auto;
+}
+
+.savings-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.savings-table caption {
+    font-size: 20px;
+    font-weight: bold;
+    color: #176B35;
+    padding: 15px;
+}
+
+.savings-table th,
+.savings-table td {
+    border: 1px solid #CCCCCC;
+    padding: 15px;
+    text-align: left;
+}
+
+.savings-table thead {
+    background-color: #176B35;
+    color: #FFFFFF;
+}
+
+.savings-table tbody tr:nth-child(even) {
+    background-color: #EAF6EC;
+}
+
+.savings-table tfoot {
+    background-color: #FFD54F;
+    font-weight: bold;
+}
+
+.savings-highlight {
+    background-color: #EAF6EC;
+    color: #176B35;
+    font-weight: bold;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.tutorials .button {
+    margin: 8px;
+}
+
+/* Responsive Interior Pages */
+
+@media screen and (max-width: 600px) {
+
+    .page-banner h1 {
+        font-size: 32px;
+    }
+
+    .page-banner p {
+        font-size: 17px;
+    }
+
+    .content-section {
+        padding: 25px 15px;
+    }
+
+    .savings-table th,
+    .savings-table td {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+}
+
+/* Shopping Savings Planner */
+
+.shopping-form {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #fff0f5;
+    border-radius: 12px;
+}
+
+.shopping-form fieldset {
+    border: 2px solid #21853d;
+    border-radius: 10px;
+    padding: 25px;
+    min-width: 0;
+}
+
+.shopping-form legend {
+    color: #176536;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+.shopping-form label {
+    display: block;
+    font-weight: bold;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    color: #333333;
+}
+
+.shopping-form input:not([type="checkbox"]),
+.shopping-form select,
+.shopping-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #999999;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    box-sizing: border-box;
+    background-color: #ffffff;
+}
+
+.shopping-form textarea {
+    resize: vertical;
+}
+
+.shopping-form input:focus,
+.shopping-form select:focus,
+.shopping-form textarea:focus {
+    outline: 2px solid #21853d;
+    outline-offset: 2px;
+}
+
+.shopping-form .checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: normal;
+}
+
+.shopping-form input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #21853d;
+    flex-shrink: 0;
+}
+
+.shopping-form button {
+    margin-top: 25px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+@media screen and (max-width: 600px) {
+
+    .shopping-form {
+        padding: 12px;
+    }
+
+    .shopping-form fieldset {
+        padding: 15px;
+    }
+
+    .shopping-form legend {
+        font-size: 18px;
+    }
+
+}
+
+/* Video Tutorial Page */
+
+.video-container,
+.social-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.video-card,
+.social-card {
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    min-width: 0;
+}
+
+.video-frame {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: #222222;
+}
+
+.video-frame iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+.video-card h3,
+.social-card h3 {
+    color: #176536;
+    font-size: 24px;
+    margin-top: 20px;
+}
+
+.creator-credit {
+    color: #176536;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.social-card {
+    background-color: #fff0f5;
+    border-top: 5px solid #ff60aa;
+}
+
+.social-card .button,
+.video-card .button,
+.tutorials .button {
+    margin: 8px 5px 8px 0;
+}
+
+@media screen and (max-width: 768px) {
+
+    .video-container,
+    .social-container {
+        grid-template-columns: 1fr;
+    }
+
+    .video-card,
+    .social-card {
+        padding: 15px;
     }
 
 }
